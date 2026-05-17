@@ -1,0 +1,565 @@
+/* queries.css: Responsive Media Queries */
+/* ----------- Tablets (max-width: 1200px) ----------- */
+@media (max-width:1300px){
+    .city-pic img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.city-info{
+    width:90%;
+    margin-left:5%;
+}
+.section-plans{
+    margin-left:-10%;
+}
+.plan-heading{
+    padding-left:10%;
+}
+#ta{
+    height: 200px;
+  }
+}
+/* ----------- Tablets (max-width: 1024px) ----------- */
+@media (max-width: 1024px) {
+  .row, .hero-text-box {
+    max-width: 900px;
+    width: 95%;
+  }
+  .section-plans{
+    margin-left:0%;
+}
+.plan-heading{
+    padding-left:0%;
+}
+
+ .footer .row {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer .col {
+        width: 100%;
+        text-align: center;
+        margin: 18px 0;
+    }
+    .footer-nav,
+    .footer-social {
+        justify-content: center;
+        gap: 18px;
+        flex-direction: row;
+    }
+
+  .meals-showcase li {
+    width: 50%;
+  }
+  .plan-header, .testimonials-header, .cities-header {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  }
+  .col {
+    margin-right: 0;
+  }
+  .plan-box {
+    width: 95%;
+    margin-left:10%;
+  }
+
+  #nav-links{
+    font-size:90%;
+    margin-top:15px;
+    margin-right:10%;
+}
+  .city-box {
+        flex: 0 0 calc(50% - 20px); /* Two per row but slightly tighter */
+    }
+
+    .cities-header {
+        gap: 20px; /* Reduce spacing between boxes */
+        padding: 10px;
+    }
+
+    .city-info {
+        padding: 30px; /* Slightly less padding */
+    }
+
+    .city-pic img {
+        width: 120%;  /* Adjust image size slightly smaller */
+        height: auto;
+    }
+
+    .city-box h3 {
+        font-size: 100%;
+    }
+
+    .city-box ul li {
+        font-size: 90%;
+    }
+    .plan-box{
+        width:100%;
+        margin-right:10%;
+        align-self: flex-start; /* make sure the individual boxes follow left alignment */
+        margin-bottom: 30px;
+    }
+    .boxed{
+        padding-left:0;
+        margin-left:0;
+    }
+    .plan-header{
+        padding:0;
+        display: inline-block;
+        margin-bottom:5%;
+    }
+    .basic{
+        height:70%
+    }
+    .plan-price{
+    font-size: 200%;
+    margin-bottom: 10px;
+    font-weight: 100;
+    color:#2ecd30;
+}
+.contact-form {
+    width: 120%;
+    padding: 0 5px;
+  }
+  footer {
+    padding: 20px;
+    font-size: 90%;
+  }
+  .footer-nav, .footer-social {
+    float: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  .footer-nav li, .footer-social li {
+    margin: 5px 0;
+    display: block;
+  }
+  /* .undo{
+    display:none;
+  } */
+  .form-header{
+    width:80%;
+    
+  }
+  input[type=text],
+  input[type=email],
+  select,
+  textarea{
+    width: 80%;
+    height:auto;
+    padding: 0px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    margin-top:0px;
+  }
+  .form-header{
+    padding:0%;
+    margin:0%;
+  }
+  #ta{
+    height: 100px;
+  }
+  .section-form{
+    margin-bottom:40%;
+}
+.nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px; /* Adjust based on navbar height */
+    right: 20px;
+    width: 200px;
+    z-index: 100;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .nav-links li{
+    font-size:130%;
+  }
+}
+
+/* ----------- Mobile Devices (max-width: 600px) ----------- */
+@media (max-width: 600px) {
+  .row, .hero-text-box {
+    max-width: 100%;
+    width: 100%;
+    padding: 0px;
+  }
+  .row, .hero-text-box, .container {
+    padding-left: 3vw;
+    padding-right: 3vw;
+    /* Or use padding: 0 5vw; */
+  }
+  .hero-text-box{
+    padding-left:5%;
+    /* padding-right:10%; */
+  }
+  .btns-full{
+    padding-right: 0;
+  }
+
+  header {
+    background-attachment: scroll;
+    min-height: 400px;
+  }
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding-left: 0;
+  }
+  .nav-links li {
+    margin-bottom: 10px;
+  }
+  h1 {
+    font-size: 160%;
+  }
+  h2 {
+    font-size: 120%;
+  }
+  .rowed {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .meals-showcase {
+    flex-direction: column;
+  }
+  .meals-showcase li {
+    width: 100%;
+    float: none;
+    padding: 5px 0;
+  }
+  .meal-pic img, .city-pic img {
+    width: 100%;
+    height: 150px;
+    max-width: 100%;
+  }
+  .plan-box {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .contact-form {
+    width: 120%;
+    padding: 0 5px;
+  }
+  footer {
+    padding: 20px;
+    font-size: 90%;
+  }
+  .footer-nav, .footer-social {
+    float: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  .footer-nav li, .footer-social li {
+    margin: 5px 0;
+    display: block;
+  }
+  /* .undo{
+    display:none;
+  } */
+  .form-header{
+    width:80%;
+    
+  }
+  input[type=text],
+  input[type=email],
+  select,
+  textarea{
+    width: 80%;
+    height:auto;
+    padding: 0px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    margin-top:0px;
+  }
+  .form-header{
+    padding:0%;
+    margin:0%;
+  }
+  #ta{
+    height: 100px;
+  }
+  .section-form{
+    margin-bottom:120%;
+}
+ .city-info{
+    width:80%;
+    margin-left:11%;
+    margin-bottom:5%;
+    padding:2%;
+  }
+  .meal-pic img{
+    height:60%;
+  }
+  .box{
+    font-size:90%;
+}
+#nav-links{
+    font-size:70%;
+    margin-top:15px;
+    margin-right:10%;
+}
+.long-copy{
+    margin:10px;
+}
+.step-box{
+    font-size:75%;
+}
+.work-step div{
+    color:#29c92b;
+    border: 4px solid #29c92b;
+    display: inline-block;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    text-align: center;
+    padding: 5px;
+    float:left;
+    font-size: 100%;
+    margin-right: 10px;
+}
+.btn-app img{
+    height: 40px;
+    width: auto;
+    margin-right: 10px;
+    border-radius: 10px;
+    margin-top:0%;
+}
+.work-step:last-of-type{
+    margin-bottom: 40px;;
+}
+.phone{
+    border-radius: 10px;
+    margin-top:25%;
+    width: 80%;
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+}
+  footer{
+    background-color:#333;
+    font-size: 85%;
+    padding-top:60px;
+}
+   .section-plans{
+    margin-left:-10%;
+}
+.plan-heading{
+    padding-left:12%;
+}
+.navbar {
+    flex-direction: column;
+    padding: 10px 0;
+  }
+  #nav-links {
+    width: 90vw;
+    right: 5vw;
+    margin-top: 10%;
+    font-size: 90%;
+    padding: 0 0;
+  }
+  #nav-links li {
+    margin-bottom: 10px;
+    text-align:right;
+    padding-left: 16px;
+    font-size:90%;
+  }
+  #hamburger {
+    width: 28px;
+    height: 22px;
+    padding: 2px;
+    margin-top: 5px;
+    margin-left:85%;
+    margin-top:-11%;
+  }
+
+  .footer {
+        padding: 28px 0 14px 0;
+        font-size: 90%;
+    }
+    .footer-nav,
+    .footer-social {
+        gap: 12px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-nav li,
+    .footer-social li {
+        margin: 5px 0;
+        display: block;
+    }
+    .footer-nav li a {
+        font-size: 0.98rem;
+        padding: 3px 0;
+    }
+    .footer-social li a {
+        width: 32px;
+        height: 32px;
+    }
+    .footer-social ion-icon {
+        font-size: 18px;
+    }
+    .footer-copyright {
+        font-size: 13px;
+        margin-top: 18px;
+    }
+}
+
+
+/* ----------- Small Mobile Devices (max-width: 400px) ----------- */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 110%;
+    padding:10px;
+  }
+  h2 {
+    font-size: 90%;
+  }
+  .hero-text-box{
+    padding-left:3%;
+    /* padding-right:10%; */
+  }
+  .city-info{
+    width:80%;
+    margin-left:11%;
+    margin-bottom:5%;
+    padding:2%;
+  }
+  .btns, input[type=submit] {
+    padding: 8px 16px;
+    font-size: 90%;
+  }
+  .form-header{
+    width:80%;
+    
+  }
+  input[type=text],
+  input[type=email],
+  select,
+  textarea{
+    width: 80%;
+    height:auto;
+    padding: 0px;
+    border-radius: 3px;
+    border: 1px solid #ccc;
+    margin-top:0px;
+  }
+  .form-header{
+    padding:0%;
+    margin:0%;
+  }
+  #ta{
+    height: 100px;
+  }
+  .section-form{
+    margin-bottom:140%;
+}
+  footer{
+    background-color:#333;
+    font-size: 65%;
+    padding-top:60px;
+}
+.step-box{
+    font-size:70%;
+}
+.work-step div{
+    color:#29c92b;
+    border: 4px solid #29c92b;
+    display: inline-block;
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+    text-align: center;
+    padding: 5px;
+    float:left;
+    font-size: 100%;
+    margin-right: 10px;
+}
+.btn-app img{
+    height: 30px;
+    width: auto;
+    margin-right: 10px;
+    border-radius: 10px;
+    margin-top:0%;
+}
+.work-step:last-of-type{
+    margin-bottom: 40px;;
+}
+.phone{
+    border-radius: 10px;
+    margin-top:25%;
+    width: 90%;
+    box-shadow: 10px 10px 20px rgba(0,0,0,0.3);
+}
+.box{
+    font-size:80%;
+}
+#nav-links{
+    font-size:70%;
+    margin-top:15px;
+}
+.long-copy{
+    margin:10px;
+}
+#nav-links {
+    width: 98vw;
+    right: 1vw;
+    top: 45px;
+    font-size: 80%;
+    padding: 8px 0;
+  }
+  #nav-links li {
+    margin-top: 8px;
+    padding-left: 10px;
+    font-size:80%;
+  }
+  #hamburger {
+    width: 24px;
+    height: 18px;
+    margin-bottom:20px;
+    margin-top:-11%;
+  }
+
+  .nav-links{
+    margin-top:90px
+  }
+  #nav-links:first-child{
+    margin-top: 10%;
+  }
+
+  .company-name{
+    font-size:80%;
+  }
+
+   .footer {
+        font-size: 65%;
+        padding-top: 20px;
+    }
+    .footer-nav li a {
+        font-size: 0.92rem;
+    }
+    .footer-social li a {
+        width: 28px;
+        height: 28px;
+    }
+    .footer-social ion-icon {
+        font-size: 16px;
+    }
+}
